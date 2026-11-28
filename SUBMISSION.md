@@ -1,15 +1,13 @@
 # DoraHacks submission draft — Liquidation Guardian
 
 **Do not submit this file itself. Paste its fields into the DoraHacks
-submission form for the Reactive Omni Buildathon. Do NOT submit before the
-demo video link below is filled in.**
+submission form for the Reactive Omni Buildathon.**
 
 - **Project title:** Liquidation Guardian
 - **Track:** Track 1 — Every Second Counts
 - **Team:** velt (solo)
 - **Repository (public):** https://github.com/Velt89/liquidation-guardian
-- **Demo video:** [TODO — paste the <3 min video link here after recording;
-  script in DEMO-VIDEO-SCRIPT.md]
+- **Demo video:** https://youtu.be/_tJjxHGfmV0 (88.6 s, uploaded 2026-11-28; script in DEMO-VIDEO-SCRIPT.md)
 
 ## Description (one paragraph)
 
@@ -62,7 +60,7 @@ the oracle price moves.
 
 ## Checklist before submitting
 
-- [ ] Public repo with the deployed addresses and loop tx hashes (repo creation blocked 2026-11-28 — see below)
+- [x] Public repo with the deployed addresses and loop tx hashes (pushed 2026-11-28, commit `ac2ab089eaa79aa5ee8bf9e947fbbaff8e3a2c24`)
 - [x] Full loop ran live on testnet (2026-11-28)
-- [ ] Demo video recorded (< 3 min) and link pasted above
+- [x] Demo video recorded (< 3 min) and link pasted above (uploaded 2026-11-28: https://youtu.be/_tJjxHGfmV0)
 - [ ] Form submitted on DoraHacks before **2026-12-06 03:00 WIB**
