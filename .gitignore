@@ -1,0 +1,6 @@
+out/
+cache/
+broadcast/
+# Phase 2 driver loads the deployer keystore — never publish it.
+phase2.mjs
+phase2-state.json
